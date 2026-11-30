@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T13:22:44.932490+00:00",
+  "updated_at": "2026-11-30T15:25:21.199871+00:00",
   "records": [
     {
       "source": "PubMed",
@@ -7230,7 +7230,7 @@
       "title": "Using NICU Discharge Education Tools to Enhance Discharge Preparation for Parents of Moderate to Late Preterm Infants",
       "date": "2023-12-11",
       "url": "https://clinicaltrials.gov/study/NCT06177951",
-      "status": "UNKNOWN",
+      "status": "COMPLETED",
       "review_status": "metadata_only"
     },
     {
@@ -16161,6 +16161,366 @@
       "date": "2021-04-13",
       "url": "https://clinicaltrials.gov/study/NCT04847882",
       "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT06504160",
+      "title": "Targeted Investigation of Microbiome 2 Treat Atopic Dermatitis (TIME-2)",
+      "date": "2024-07-10",
+      "url": "https://clinicaltrials.gov/study/NCT06504160",
+      "status": "RECRUITING",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT06099704",
+      "title": "Observational Study of Canadian Patients (6 Years or Older) Receiving Dupixent® for Moderate to Severe Atopic Dermatitis",
+      "date": "2023-10-10",
+      "url": "https://clinicaltrials.gov/study/NCT06099704",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT05944991",
+      "title": "Effect of Olive Oil Massage on Growth in Preterm Low Birth Weight Neonate: A Randomized Controlled Clinical Trial",
+      "date": "2023-07-06",
+      "url": "https://clinicaltrials.gov/study/NCT05944991",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT03219697",
+      "title": "Preventing and Addressing At-obesity-Risk Early Years INtervention with Home Visits in Toronto (PARENT): a Pragmatic RCT",
+      "date": "2017-06-27",
+      "url": "https://clinicaltrials.gov/study/NCT03219697",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT01878617",
+      "title": "A Clinical and Molecular Risk-Directed Therapy for Newly Diagnosed Medulloblastoma",
+      "date": "2013-06-10",
+      "url": "https://clinicaltrials.gov/study/NCT01878617",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT06791278",
+      "title": "Improvements in Daily Activity and Exercise in School Children: the ActChild Study",
+      "date": "2024-12-17",
+      "url": "https://clinicaltrials.gov/study/NCT06791278",
+      "status": "NOT_YET_RECRUITING",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT02973815",
+      "title": "New Ulm at HOME (Healthy Offerings Via the Mealtime Environment), NU-HOME",
+      "date": "2016-11-08",
+      "url": "https://clinicaltrials.gov/study/NCT02973815",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT07490548",
+      "title": "Lifestyle Medicine Adherence, Mental Wellbeing, and Quality of Life in Pediatric Oncology in Ecuador",
+      "date": "2026-03-18",
+      "url": "https://clinicaltrials.gov/study/NCT07490548",
+      "status": "ENROLLING_BY_INVITATION",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT06400381",
+      "title": "Effectiveness of Mindfulness-Based Interventions on Professional Quality of Life, Work Engagement, and Sleep Quality",
+      "date": "2024-04-16",
+      "url": "https://clinicaltrials.gov/study/NCT06400381",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT06970392",
+      "title": "Brief Sleep Intervention for Bedtime Resistance",
+      "date": "2025-05-06",
+      "url": "https://clinicaltrials.gov/study/NCT06970392",
+      "status": "RECRUITING",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT05793112",
+      "title": "INF108F in Infants With Food Protein Induced Proctocolitis",
+      "date": "2023-03-17",
+      "url": "https://clinicaltrials.gov/study/NCT05793112",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT03980067",
+      "title": "Impact of Pre-Sedation Virtual Reality Game on Post-Discharge Negative Behaviors in the Pediatric Emergency Department",
+      "date": "2019-06-06",
+      "url": "https://clinicaltrials.gov/study/NCT03980067",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT02124460",
+      "title": "Connect 4 Health: An Intervention to Improve Childhood Obesity Outcomes",
+      "date": "2014-04-14",
+      "url": "https://clinicaltrials.gov/study/NCT02124460",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT02052518",
+      "title": "Early Childhood Obesity Prevention Program",
+      "date": "2014-01-27",
+      "url": "https://clinicaltrials.gov/study/NCT02052518",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT07095010",
+      "title": "Lifestyle Habits and Metabolic Dysfunction-Associated Steatotic Liver Disease in Youth",
+      "date": "2025-06-06",
+      "url": "https://clinicaltrials.gov/study/NCT07095010",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT03067025",
+      "title": "Sleep, Physical Activity and Multiple Sclerosis Symptoms in Pediatric Multiple Sclerosis",
+      "date": "2017-01-03",
+      "url": "https://clinicaltrials.gov/study/NCT03067025",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT00214968",
+      "title": "Assess the Safety and Effectiveness of PROVIGIL Treatment in Children and Adolescents With Excessive Sleepiness",
+      "date": "2005-09-14",
+      "url": "https://clinicaltrials.gov/study/NCT00214968",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT05235724",
+      "title": "A Study to Assess the Reliability/Feasibility of Using Emerald Touchless Sensor for Scratching and Sleep Quantification in a Subset of Participants From PEDISTAD Study (OBS15333; NCT03687359)",
+      "date": "2022-02-01",
+      "url": "https://clinicaltrials.gov/study/NCT05235724",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT03362918",
+      "title": "Polycystic Ovary Syndrome and Exercise",
+      "date": "2017-11-09",
+      "url": "https://clinicaltrials.gov/study/NCT03362918",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT05165589",
+      "title": "Validation of Active-Insights Device to Measure Crying Time",
+      "date": "2021-10-15",
+      "url": "https://clinicaltrials.gov/study/NCT05165589",
+      "status": "UNKNOWN",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT04486768",
+      "title": "International CDKL5 Registry",
+      "date": "2020-02-06",
+      "url": "https://clinicaltrials.gov/study/NCT04486768",
+      "status": "SUSPENDED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT00075101",
+      "title": "Sleep, Fatigue, and Dexamethosone in Children With Leukemia",
+      "date": "2004-01-02",
+      "url": "https://clinicaltrials.gov/study/NCT00075101",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT07592442",
+      "title": "Effect of Melatonin Supplementation on Excecutive Functions, Sleep Quality and Glycemic Metrics Among Adolescents With Type 1 Diabetes Mellitus",
+      "date": "2026-05-09",
+      "url": "https://clinicaltrials.gov/study/NCT07592442",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT03781505",
+      "title": "Intravenous Paracetamol in Combination With Caudal Ropivacaine",
+      "date": "2018-11-23",
+      "url": "https://clinicaltrials.gov/study/NCT03781505",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT01721395",
+      "title": "Effect of Agave Syrup, Placebo, and No Treatment on Nocturnal Cough and Sleep Quality for Coughing Infants/Toddlers and Their Parents",
+      "date": "2012-10-26",
+      "url": "https://clinicaltrials.gov/study/NCT01721395",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT04473612",
+      "title": "Physical Status and Upper Airway Function in Neuromuscular Patients",
+      "date": "2020-07-08",
+      "url": "https://clinicaltrials.gov/study/NCT04473612",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT00933881",
+      "title": "Gestational Diabetes and Sleep-Disordered Breathing",
+      "date": "2009-07-06",
+      "url": "https://clinicaltrials.gov/study/NCT00933881",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT01491919",
+      "title": "Safety Study of Lisinopril in Children and Adolescents With a Kidney Transplant",
+      "date": "2011-11-29",
+      "url": "https://clinicaltrials.gov/study/NCT01491919",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT07395752",
+      "title": "Youth Suicide and Self-Harm Intervention: Clinical and Biological Outcomes Study",
+      "date": "2026-02-01",
+      "url": "https://clinicaltrials.gov/study/NCT07395752",
+      "status": "RECRUITING",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT07129538",
+      "title": "Outcomes of Inspiratory Muscle Training in FMF Adolescents",
+      "date": "2025-08-12",
+      "url": "https://clinicaltrials.gov/study/NCT07129538",
+      "status": "RECRUITING",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT06067425",
+      "title": "Safety, Tolerability, Pharmacokinetics, Pharmacodynamics, and Efficacy of SAR442501 in Pediatric Participants With Achondroplasia",
+      "date": "2023-09-20",
+      "url": "https://clinicaltrials.gov/study/NCT06067425",
+      "status": "TERMINATED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT02040766",
+      "title": "A Safety and Efficacy Study of Beclomethasone Dipropionate Delivered Via Breath-Actuated Inhaler (BAI) or Metered-Dose Inhaler (MDI) in Participants Ages 4-11 Years Old With Persistent Asthma",
+      "date": "2014-01-16",
+      "url": "https://clinicaltrials.gov/study/NCT02040766",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT02564354",
+      "title": "Exploratory Study to Evaluate QR-010 in Subjects With Cystic Fibrosis ΔF508 CFTR Mutation",
+      "date": "2015-09-29",
+      "url": "https://clinicaltrials.gov/study/NCT02564354",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT07360977",
+      "title": "Myrosinase Bioactivated Gglucoraphanin for the Treatment of Neurodegenerative Diseases (GRA-MYR-ND)",
+      "date": "2025-12-18",
+      "url": "https://clinicaltrials.gov/study/NCT07360977",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT06496477",
+      "title": "Light Therapy to Treat Depression in Pediatric Stem Cell Therapy Recipients",
+      "date": "2023-11-09",
+      "url": "https://clinicaltrials.gov/study/NCT06496477",
+      "status": "WITHDRAWN",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT04068792",
+      "title": "A Two-Part Infant Study for Early Diagnosis of Respiratory Syncytial Virus (RSV) and Evaluation of JNJ-53718678 in RSV Acute Respiratory Tract Disease",
+      "date": "2019-08-23",
+      "url": "https://clinicaltrials.gov/study/NCT04068792",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT05486611",
+      "title": "Digital Therapeutic vs Educational App for Depression Among Adolescents",
+      "date": "2022-08-01",
+      "url": "https://clinicaltrials.gov/study/NCT05486611",
+      "status": "TERMINATED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT00566371",
+      "title": "The Effect of a Once Daily Dose of Atomoxetine (ATX) on ADHD-Related Insomnia in Children and Adolescents",
+      "date": "2007-11-30",
+      "url": "https://clinicaltrials.gov/study/NCT00566371",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT06005272",
+      "title": "Mothers Working to Prevent Early Stillbirth Study 20-28",
+      "date": "2023-05-09",
+      "url": "https://clinicaltrials.gov/study/NCT06005272",
+      "status": "RECRUITING",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT05970172",
+      "title": "A Study of Roxadustat to Treat Anemia in Children and Teenagers With Chronic Kidney Disease",
+      "date": "2023-07-25",
+      "url": "https://clinicaltrials.gov/study/NCT05970172",
+      "status": "ACTIVE_NOT_RECRUITING",
       "review_status": "metadata_only"
     }
   ],
