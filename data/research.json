@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T22:36:44.465805+00:00",
+  "updated_at": "2026-12-03T03:48:01.964251+00:00",
   "records": [
     {
       "source": "PubMed",
@@ -16917,6 +16917,429 @@
       "date": "2026-07-20",
       "url": "https://clinicaltrials.gov/study/NCT07723976",
       "status": "RECRUITING",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT05488379",
+      "title": "Child Healthcare at MATER - Pediatric Study",
+      "date": "2022-04-01",
+      "url": "https://clinicaltrials.gov/study/NCT05488379",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT06385054",
+      "title": "Effect of Probiotics on Infantile Colic Symptoms",
+      "date": "2024-04-23",
+      "url": "https://clinicaltrials.gov/study/NCT06385054",
+      "status": "RECRUITING",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT06442774",
+      "title": "MamaConecta: Digital Tool for Maternal Mental Health",
+      "date": "2024-05-14",
+      "url": "https://clinicaltrials.gov/study/NCT06442774",
+      "status": "RECRUITING",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT06175182",
+      "title": "Assessment of Cognitive Function and Exercise Capacity in Cystic Fibrosis",
+      "date": "2023-11-30",
+      "url": "https://clinicaltrials.gov/study/NCT06175182",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT00635505",
+      "title": "Controlled, 12-Week Study of Albuterol HFA Versus the Active Control, Proventil(R)-HFA in Asthmatic Patients",
+      "date": "2008-03-07",
+      "url": "https://clinicaltrials.gov/study/NCT00635505",
+      "status": "TERMINATED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT02425202",
+      "title": "Ketamine Infusion for Pediatric Patients With Obstructive Sleep Apnea Syndrome (OSAS) After Tonsillectomy",
+      "date": "2015-04-14",
+      "url": "https://clinicaltrials.gov/study/NCT02425202",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT02230566",
+      "title": "A Phase 3 Study of UX003 Recombinant Human Betaglucuronidase (rhGUS) Enzyme Replacement Therapy in Patients With Mucopolysaccharidosis Type 7 (MPS 7)",
+      "date": "2014-08-22",
+      "url": "https://clinicaltrials.gov/study/NCT02230566",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT06462651",
+      "title": "Effect of Probiotic Limosilactobacillus Reuteri (L. Reuteri) on Crying and Fussing Time in Infants With Colic",
+      "date": "2024-06-12",
+      "url": "https://clinicaltrials.gov/study/NCT06462651",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT03530137",
+      "title": "Collaboration to Promote Early Childhood Well Being in Families Experiencing Homelessness",
+      "date": "2018-05-08",
+      "url": "https://clinicaltrials.gov/study/NCT03530137",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT03843437",
+      "title": "Tencel vs. Standard Cotton Therapeutic Garments as an Adjunct Treatment for Moderate to Severe Atopic Dermatitis in Children",
+      "date": "2019-02-14",
+      "url": "https://clinicaltrials.gov/study/NCT03843437",
+      "status": "WITHDRAWN",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT06904495",
+      "title": "Assessment of Sleep Quality in Patients Treated for Cancer Between 15 and 24 Years of Age",
+      "date": "2025-03-21",
+      "url": "https://clinicaltrials.gov/study/NCT06904495",
+      "status": "RECRUITING",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT06466148",
+      "title": "JessieHug Feasibility and Usability Assessment",
+      "date": "2024-06-12",
+      "url": "https://clinicaltrials.gov/study/NCT06466148",
+      "status": "TERMINATED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT07088055",
+      "title": "Trial to Compare the Effects of Myo Munchee Therapy and Oral Motor Therapy (OMT) in Pediatric Patients to Treat Maxillary Deficiency and Orofacial Myofunctional Dysfunction (OMD).",
+      "date": "2025-06-26",
+      "url": "https://clinicaltrials.gov/study/NCT07088055",
+      "status": "RECRUITING",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT07423962",
+      "title": "The Effect of Sleep Caps on Sleep and Physiological Parameters in Infants in the Neonatal Intensive Care Unit",
+      "date": "2025-12-09",
+      "url": "https://clinicaltrials.gov/study/NCT07423962",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT02781168",
+      "title": "Influence of the Use of Hearing Protection in the Salivary Cortisol Level and in the Sleep of Premature Infants",
+      "date": "2016-05-09",
+      "url": "https://clinicaltrials.gov/study/NCT02781168",
+      "status": "UNKNOWN",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT02632825",
+      "title": "Effects of Nasal High Flow Therapy on Ventilation and Gas Exchange in Healthy Newborns",
+      "date": "2015-09-10",
+      "url": "https://clinicaltrials.gov/study/NCT02632825",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT00622518",
+      "title": "Ear Drops for Children With Otitis Media",
+      "date": "2008-02-13",
+      "url": "https://clinicaltrials.gov/study/NCT00622518",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT07868380",
+      "title": "Effects of Two Swaddling Techniques on Infant Sleep, Crying, and Maternal Comfort",
+      "date": "2026-10-05",
+      "url": "https://clinicaltrials.gov/study/NCT07868380",
+      "status": "NOT_YET_RECRUITING",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT04820946",
+      "title": "Evolution of DMDD Children and Adolescent",
+      "date": "2021-03-25",
+      "url": "https://clinicaltrials.gov/study/NCT04820946",
+      "status": "TERMINATED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT05863910",
+      "title": "Real World Evidence on the Use of Medical Cannabis in Pediatrics",
+      "date": "2023-02-13",
+      "url": "https://clinicaltrials.gov/study/NCT05863910",
+      "status": "RECRUITING",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT02781376",
+      "title": "Evidence-based Diagnosis and Management of Pediatric Obstructive Sleep Apnea in Primary Care",
+      "date": "2016-05-16",
+      "url": "https://clinicaltrials.gov/study/NCT02781376",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT04035291",
+      "title": "Effectiveness of Family Collaborative Physiotherapy Programs With High-risk Infants",
+      "date": "2019-07-23",
+      "url": "https://clinicaltrials.gov/study/NCT04035291",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT03217708",
+      "title": "Post Discharge Circadian Rhythms Post Adenotonsillectomy",
+      "date": "2017-04-25",
+      "url": "https://clinicaltrials.gov/study/NCT03217708",
+      "status": "WITHDRAWN",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT07392489",
+      "title": "Decreasing Harms and Improving Child Health",
+      "date": "2026-01-23",
+      "url": "https://clinicaltrials.gov/study/NCT07392489",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT03466359",
+      "title": "Energy Intake and Energy Deficit in Obese Adolescents",
+      "date": "2018-02-08",
+      "url": "https://clinicaltrials.gov/study/NCT03466359",
+      "status": "UNKNOWN",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT05633225",
+      "title": "Central Sensitization and Physical Activity in Adolescents With HSD/hEDS",
+      "date": "2022-10-19",
+      "url": "https://clinicaltrials.gov/study/NCT05633225",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT02674126",
+      "title": "The Efficacy of Maternal Sound for Pediatric Patients Undergoing Cardiac Surgery",
+      "date": "2016-01-31",
+      "url": "https://clinicaltrials.gov/study/NCT02674126",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT05172011",
+      "title": "Understanding the Long-term Impact of COVID on Children and Families",
+      "date": "2021-12-27",
+      "url": "https://clinicaltrials.gov/study/NCT05172011",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT04971044",
+      "title": "Competency Based Approaches for Community Health 2",
+      "date": "2020-10-26",
+      "url": "https://clinicaltrials.gov/study/NCT04971044",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT06258837",
+      "title": "Treatment of Obstructive Sleep Apnea With Personalized Surgery in Children With Small Tonsils",
+      "date": "2024-02-06",
+      "url": "https://clinicaltrials.gov/study/NCT06258837",
+      "status": "RECRUITING",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT06863207",
+      "title": "Autonomic Reactivity and Personalized Neurostimulation",
+      "date": "2025-03-03",
+      "url": "https://clinicaltrials.gov/study/NCT06863207",
+      "status": "RECRUITING",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT05737784",
+      "title": "A Clinical Trial of PRAX-222 in Pediatric Participants With Early Onset SCN2A Developmental and Epileptic Encephalopathy",
+      "date": "2023-02-10",
+      "url": "https://clinicaltrials.gov/study/NCT05737784",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT04199247",
+      "title": "Early Exercise to Improve Psychosocial Function After Pediatric Mild Traumatic Brain Injury",
+      "date": "2019-12-10",
+      "url": "https://clinicaltrials.gov/study/NCT04199247",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT07696338",
+      "title": "Rethinking Early Airway Clearence Therapies",
+      "date": "2026-07-06",
+      "url": "https://clinicaltrials.gov/study/NCT07696338",
+      "status": "NOT_YET_RECRUITING",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT04276363",
+      "title": "Families, Children and Teachers Thriving Together",
+      "date": "2019-10-02",
+      "url": "https://clinicaltrials.gov/study/NCT04276363",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT02162433",
+      "title": "The Effect of Dexmedetomidine on Airway Complications After Deep or Awake Extubation",
+      "date": "2014-06-10",
+      "url": "https://clinicaltrials.gov/study/NCT02162433",
+      "status": "TERMINATED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT03691363",
+      "title": "Mobile Subthreshold Exercise Program for Concussion",
+      "date": "2018-09-27",
+      "url": "https://clinicaltrials.gov/study/NCT03691363",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT04462107",
+      "title": "Longitudinal Study Evaluating Recovery After Scheduled Cesarean Delivery",
+      "date": "2020-04-07",
+      "url": "https://clinicaltrials.gov/study/NCT04462107",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT00831753",
+      "title": "Study of DTaP-IPV-Hep B-PRP~T Combined Vaccine Compared to Infanrix®Hexa in Healthy Peruvian Infants",
+      "date": "2009-01-27",
+      "url": "https://clinicaltrials.gov/study/NCT00831753",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT07911228",
+      "title": "Pediatric Research in the Outpatient Setting CoHort",
+      "date": "2026-10-26",
+      "url": "https://clinicaltrials.gov/study/NCT07911228",
+      "status": "RECRUITING",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT06847165",
+      "title": "Trigeminal Nerve Stimulation for Children With Prenatal Alcohol Exposure",
+      "date": "2025-02-16",
+      "url": "https://clinicaltrials.gov/study/NCT06847165",
+      "status": "RECRUITING",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT04517253",
+      "title": "A Study of Baricitinib (LY3009104) in Adult and Pediatric Japanese Participants With NNS/CANDLE, SAVI, and AGS",
+      "date": "2020-08-17",
+      "url": "https://clinicaltrials.gov/study/NCT04517253",
+      "status": "TERMINATED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT04968093",
+      "title": "Mindfulness for Adolescents for CM and HFEM",
+      "date": "2021-07-13",
+      "url": "https://clinicaltrials.gov/study/NCT04968093",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT00475033",
+      "title": "Study Evaluating 13-valent Pneumococcal Conjugate Vaccine in Healthy Infants",
+      "date": "2007-05-15",
+      "url": "https://clinicaltrials.gov/study/NCT00475033",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT06251063",
+      "title": "Improving Social Relationships for Adolescents With Central Disorders of Hypersomnolence",
+      "date": "2024-01-23",
+      "url": "https://clinicaltrials.gov/study/NCT06251063",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT05303987",
+      "title": "Dexmedetomidine Versus Propofol Sedation for Drug-Induced Sleep Endoscopy in Pediatric Obstructive Sleep Apnea",
+      "date": "2022-03-22",
+      "url": "https://clinicaltrials.gov/study/NCT05303987",
+      "status": "RECRUITING",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT06599398",
+      "title": "Bridging Hospital to Home for Children with Medical Complexity and Their Families",
+      "date": "2023-09-15",
+      "url": "https://clinicaltrials.gov/study/NCT06599398",
+      "status": "UNKNOWN",
       "review_status": "metadata_only"
     }
   ],
