@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T03:48:01.964251+00:00",
+  "updated_at": "2026-12-04T05:12:17.562610+00:00",
   "records": [
     {
       "source": "PubMed",
@@ -1053,7 +1053,7 @@
       "source": "PubMed",
       "id": "PMID:42874418",
       "title": "Exploring infant safe sleep practices and sleep arrangement motivations in a South African sample.",
-      "date": "2026 Oct 13",
+      "date": "2027 Jan",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42874418/",
       "review_status": "metadata_only"
     },
@@ -6339,7 +6339,7 @@
       "title": "Parent-administered Pediatric Tuina Versus Routine Care for Pediatric Functional Dyspepsia",
       "date": "2026-01-18",
       "url": "https://clinicaltrials.gov/study/NCT07369687",
-      "status": "ACTIVE_NOT_RECRUITING",
+      "status": "COMPLETED",
       "review_status": "metadata_only"
     },
     {
@@ -17340,6 +17340,393 @@
       "date": "2023-09-15",
       "url": "https://clinicaltrials.gov/study/NCT06599398",
       "status": "UNKNOWN",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT01514279",
+      "title": "Ideas Moving Parents and Adolescents to Change Together (IMPACT)",
+      "date": "2011-12-20",
+      "url": "https://clinicaltrials.gov/study/NCT01514279",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT05110456",
+      "title": "To Evaluate the Effectiveness of a Virtual and Telephone Intervention for the Prevention of Postpartum Depression in Women at Risk",
+      "date": "2021-10-13",
+      "url": "https://clinicaltrials.gov/study/NCT05110456",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT01904786",
+      "title": "Melatonin Treatment for Newborn Infants With Moderate to Severe Hypoxic Ischemic Encephalopathy",
+      "date": "2013-07-17",
+      "url": "https://clinicaltrials.gov/study/NCT01904786",
+      "status": "WITHDRAWN",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT07128173",
+      "title": "The Effect of Incubator Covers on the Sleep-wake Cycles of Newborn Babies: A Randomized Controlled Study",
+      "date": "2025-08-10",
+      "url": "https://clinicaltrials.gov/study/NCT07128173",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT07881731",
+      "title": "Postpartum Care in the NICU Multi-Site Breastfeeding",
+      "date": "2026-10-07",
+      "url": "https://clinicaltrials.gov/study/NCT07881731",
+      "status": "NOT_YET_RECRUITING",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT00654901",
+      "title": "Study of the DTaP-IPV-Hep B-PRP~T Combined Vaccine Following a Primary Series of DTacP IPV-HepB-PRP-T or Infanrix Hexa™",
+      "date": "2008-04-03",
+      "url": "https://clinicaltrials.gov/study/NCT00654901",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT06196502",
+      "title": "The Effect of Gentle Human Touch and Kangaroo Care on Pain and Crying Physiological Parameters During Hepatitis-B Vaccination in a Newborn",
+      "date": "2023-11-16",
+      "url": "https://clinicaltrials.gov/study/NCT06196502",
+      "status": "UNKNOWN",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT07931690",
+      "title": "IMPACT-Ready Study",
+      "date": "2026-09-03",
+      "url": "https://clinicaltrials.gov/study/NCT07931690",
+      "status": "NOT_YET_RECRUITING",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT05686655",
+      "title": "Sleep Quality Among Children And Adolescents With Type 1 Diabetes Mellitus",
+      "date": "2023-01-09",
+      "url": "https://clinicaltrials.gov/study/NCT05686655",
+      "status": "UNKNOWN",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT04749290",
+      "title": "Effects of an Infant Formula on Growth, Safety and Efficacy for Healthy Term Infants",
+      "date": "2021-01-30",
+      "url": "https://clinicaltrials.gov/study/NCT04749290",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT04922255",
+      "title": "Cystic Fibrosis and Urinary Incontinence",
+      "date": "2021-05-17",
+      "url": "https://clinicaltrials.gov/study/NCT04922255",
+      "status": "TERMINATED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT06254768",
+      "title": "Use of Continuous Glucose Monitors in Children and Adolescents With Obesity",
+      "date": "2023-02-27",
+      "url": "https://clinicaltrials.gov/study/NCT06254768",
+      "status": "RECRUITING",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT06116526",
+      "title": "Dupilumab De-escalation in Pediatric Atopic Dermatitis",
+      "date": "2023-10-30",
+      "url": "https://clinicaltrials.gov/study/NCT06116526",
+      "status": "TERMINATED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT04692584",
+      "title": "Effects of Mother-Sung Lullabies on Infant Pain and Maternal Anxiety",
+      "date": "2020-12-22",
+      "url": "https://clinicaltrials.gov/study/NCT04692584",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT06262152",
+      "title": "Sleep Profile of Patients With Septo-optic Dysplasia",
+      "date": "2024-01-30",
+      "url": "https://clinicaltrials.gov/study/NCT06262152",
+      "status": "UNKNOWN",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT03893708",
+      "title": "Investigating the Feasibility and Preliminary Effects of Yoga on Excessive Gestational Weight Gain",
+      "date": "2019-03-19",
+      "url": "https://clinicaltrials.gov/study/NCT03893708",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT06535087",
+      "title": "The Impact of Airway Allergic Diseases on Children's and Parents' Quality of Life",
+      "date": "2024-07-29",
+      "url": "https://clinicaltrials.gov/study/NCT06535087",
+      "status": "RECRUITING",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT05890014",
+      "title": "Effects of Diet on Perinatal Mood and Cognition",
+      "date": "2023-05-25",
+      "url": "https://clinicaltrials.gov/study/NCT05890014",
+      "status": "UNKNOWN",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT00749814",
+      "title": "Sleep Disturbances in Hospitalized Children",
+      "date": "2008-09-08",
+      "url": "https://clinicaltrials.gov/study/NCT00749814",
+      "status": "UNKNOWN",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT04845347",
+      "title": "A Wearable Morning Light Treatment for Postpartum Depression",
+      "date": "2021-04-09",
+      "url": "https://clinicaltrials.gov/study/NCT04845347",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT07966309",
+      "title": "Impact of Pre-existing Mental Health, Neurodiversity, Psychological Factors, Gender, Socioeconomics And Health Literacy on Postoperative Recovery After Tonsillectomies and Tonsillotomies",
+      "date": "2026-11-23",
+      "url": "https://clinicaltrials.gov/study/NCT07966309",
+      "status": "NOT_YET_RECRUITING",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT03356028",
+      "title": "Pedopsychiatric and Multidisciplinary Research Devoted to Children Exposed to the Attack in Nice on July 14, 2016",
+      "date": "2017-11-09",
+      "url": "https://clinicaltrials.gov/study/NCT03356028",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT07014007",
+      "title": "Tolerance and Efficacy Open-label Study With RV4421B, in Various Populations With Atopic Dermatitis for 12 Weeks",
+      "date": "2025-05-21",
+      "url": "https://clinicaltrials.gov/study/NCT07014007",
+      "status": "RECRUITING",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT05426421",
+      "title": "Tolerability of Lopinavir Versus Dolutegravir for Children and Adolescents Living With HIV",
+      "date": "2022-06-11",
+      "url": "https://clinicaltrials.gov/study/NCT05426421",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT04310371",
+      "title": "Exposure to CARDIovascular Risk Assessed by Cardiac Adiposity in oBese adOlescents Eligible to a Residential Long-term Lifestyle Intervention by Diet and eXercise (CARDIBOX)",
+      "date": "2020-02-10",
+      "url": "https://clinicaltrials.gov/study/NCT04310371",
+      "status": "UNKNOWN",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT06940713",
+      "title": "Prospective Study of the Feasibility of Brain Connectivity Imaging by Functional Ultrasound Imaging (fUS) in Newborn Infant",
+      "date": "2025-03-04",
+      "url": "https://clinicaltrials.gov/study/NCT06940713",
+      "status": "RECRUITING",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT05374746",
+      "title": "Evaluation of Parents' Knowledge About Infant Teething",
+      "date": "2022-05-08",
+      "url": "https://clinicaltrials.gov/study/NCT05374746",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT05446597",
+      "title": "SMART Concussion Trial: Symptom Management vs Alternative Randomized Treatment of Concussion Trial",
+      "date": "2022-06-07",
+      "url": "https://clinicaltrials.gov/study/NCT05446597",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT00382876",
+      "title": "Identifying the Relative Change in Ventilation in Newborns With Placement in Car Bed or Car Seat",
+      "date": "2006-09-29",
+      "url": "https://clinicaltrials.gov/study/NCT00382876",
+      "status": "UNKNOWN",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT05201924",
+      "title": "Bedtime Routines and Children's Health",
+      "date": "2021-12-21",
+      "url": "https://clinicaltrials.gov/study/NCT05201924",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT07396103",
+      "title": "Efficacy of PIMUN by Reducing Intermittent Hypoxia Events",
+      "date": "2024-11-06",
+      "url": "https://clinicaltrials.gov/study/NCT07396103",
+      "status": "RECRUITING",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT04730570",
+      "title": "Essential Coaching for Every Mother, a Postpartum Text Message Program for Canadian Mothers",
+      "date": "2021-01-19",
+      "url": "https://clinicaltrials.gov/study/NCT04730570",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT03465566",
+      "title": "Emotion Recognition in Benign Epilepsy of Childhood With Centro-Temporal Spikes (BECTS)",
+      "date": "2018-02-22",
+      "url": "https://clinicaltrials.gov/study/NCT03465566",
+      "status": "UNKNOWN",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT07169279",
+      "title": "Interventional Study of Infigratinib in Children < 3 Years Old With Achondroplasia (ACH)",
+      "date": "2025-06-23",
+      "url": "https://clinicaltrials.gov/study/NCT07169279",
+      "status": "RECRUITING",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT05673213",
+      "title": "Preterm Infants Physiological Parameters and Sleep-Wakefulness Status",
+      "date": "2023-01-01",
+      "url": "https://clinicaltrials.gov/study/NCT05673213",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT06287762",
+      "title": "A Natural History Study of RYR1-Related Disorders",
+      "date": "2024-02-29",
+      "url": "https://clinicaltrials.gov/study/NCT06287762",
+      "status": "RECRUITING",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT04047888",
+      "title": "Assessment of Risk Factors for Childhood Obesity and Nutrition Education Intervention on Infant Growth and Development",
+      "date": "2019-06-15",
+      "url": "https://clinicaltrials.gov/study/NCT04047888",
+      "status": "UNKNOWN",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT05864846",
+      "title": "A Study to Investigate Behavioral and Other Co-Occurring Outcomes With Epidiolex as Add-On Therapy in Participants Aged 1 to 65 Years of Age With Tuberous Sclerosis Complex",
+      "date": "2023-05-09",
+      "url": "https://clinicaltrials.gov/study/NCT05864846",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT05702203",
+      "title": "Creative Music Therapy in Newborns With Congenital Heart Disease",
+      "date": "2022-10-05",
+      "url": "https://clinicaltrials.gov/study/NCT05702203",
+      "status": "UNKNOWN",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT04853303",
+      "title": "VR to Improve CINV, Sleep and Pain Among Children With Cancer in HK",
+      "date": "2021-04-16",
+      "url": "https://clinicaltrials.gov/study/NCT04853303",
+      "status": "UNKNOWN",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT06987227",
+      "title": "Effects of Intelligent Parent-child Bonding Intervention on the Physical, Psychological and Social Health of Parents of Premature Infants During Hospitalization and Return Home",
+      "date": "2025-04-18",
+      "url": "https://clinicaltrials.gov/study/NCT06987227",
+      "status": "RECRUITING",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT05373979",
+      "title": "Development and Validation of Pediatric Narcolepsy Patient Reported Outcomes Scale",
+      "date": "2022-05-10",
+      "url": "https://clinicaltrials.gov/study/NCT05373979",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT03432182",
+      "title": "Body Movements Analysis During Sleep in Very Premature Infants",
+      "date": "2018-02-01",
+      "url": "https://clinicaltrials.gov/study/NCT03432182",
+      "status": "COMPLETED",
       "review_status": "metadata_only"
     }
   ],
