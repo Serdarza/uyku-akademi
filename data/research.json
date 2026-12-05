@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T05:12:17.562610+00:00",
+  "updated_at": "2026-12-05T13:18:53.322390+00:00",
   "records": [
     {
       "source": "PubMed",
@@ -17727,6 +17727,69 @@
       "date": "2018-02-01",
       "url": "https://clinicaltrials.gov/study/NCT03432182",
       "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT02768818",
+      "title": "Modulation of the Intestinal Flora With the Probiotic VIVOMIXX™ in Pregnant Women at Risk of Metabolic Complications",
+      "date": "2016-04-20",
+      "url": "https://clinicaltrials.gov/study/NCT02768818",
+      "status": "UNKNOWN",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT06147050",
+      "title": "Effect of Metformin in Reducing Fatigue in Long COVID in Adolescents",
+      "date": "2023-11-24",
+      "url": "https://clinicaltrials.gov/study/NCT06147050",
+      "status": "UNKNOWN",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT07418554",
+      "title": "Sleep Disturbances in Children and Adolescents With Post-traumatic Stress Disorder (PTSD): a Randomized Double-blind Placebo-controlled Trial to Investigate the Efficacy of Pediatric Prolonged-release Melatonin",
+      "date": "2026-02-10",
+      "url": "https://clinicaltrials.gov/study/NCT07418554",
+      "status": "NOT_YET_RECRUITING",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT05838443",
+      "title": "Mindfulness Surgical Pain Outcomes",
+      "date": "2023-04-19",
+      "url": "https://clinicaltrials.gov/study/NCT05838443",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT05269290",
+      "title": "Efficacy and Safety of Ingavirin®, Syrup, 30 mg/5 ml, in Children With Influenza and Other Acute Respiratory Viral Infections",
+      "date": "2022-01-28",
+      "url": "https://clinicaltrials.gov/study/NCT05269290",
+      "status": "COMPLETED",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT07899944",
+      "title": "Acupuncture Combined With Transcutaneous Electrical Acupoint Stimulation for Constipation-Predominant Irritable Bowel Syndrome With Anxiety State",
+      "date": "2026-09-08",
+      "url": "https://clinicaltrials.gov/study/NCT07899944",
+      "status": "NOT_YET_RECRUITING",
+      "review_status": "metadata_only"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "id": "NCT03229863",
+      "title": "An Examination of Infants' Microbiome, Nutrition, and Development Study.",
+      "date": "2017-07-07",
+      "url": "https://clinicaltrials.gov/study/NCT03229863",
+      "status": "ACTIVE_NOT_RECRUITING",
       "review_status": "metadata_only"
     }
   ],
