@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T13:28:21.563988+00:00",
+  "updated_at": "2026-12-07T15:17:47.769520+00:00",
   "records": [
     {
       "source": "PubMed",
@@ -4710,7 +4710,7 @@
       "title": "CPAP vs High-Flow Nasal Cannula for Treating Sleep Apnea in Children",
       "date": "2026-05-07",
       "url": "https://clinicaltrials.gov/study/NCT07600333",
-      "status": "NOT_YET_RECRUITING",
+      "status": "RECRUITING",
       "review_status": "metadata_only"
     },
     {
@@ -15719,7 +15719,7 @@
       "title": "Multicenter Prospective Cohort Study of Twin Maternal-Child Dyads in China",
       "date": "2024-03-17",
       "url": "https://clinicaltrials.gov/study/NCT06414655",
-      "status": "RECRUITING",
+      "status": "UNKNOWN",
       "review_status": "metadata_only"
     },
     {
