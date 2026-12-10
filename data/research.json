@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T17:54:37.100896+00:00",
+  "updated_at": "2026-12-10T19:40:22.639554+00:00",
   "records": [
     {
       "source": "PubMed",
@@ -2164,7 +2164,7 @@
       "title": "Studying Melatonin and Recovery in Teens",
       "date": "2023-10-09",
       "url": "https://clinicaltrials.gov/study/NCT06093477",
-      "status": "RECRUITING",
+      "status": "ACTIVE_NOT_RECRUITING",
       "review_status": "metadata_only"
     },
     {
@@ -16511,7 +16511,7 @@
       "title": "Mothers Working to Prevent Early Stillbirth Study 20-28",
       "date": "2023-05-09",
       "url": "https://clinicaltrials.gov/study/NCT06005272",
-      "status": "RECRUITING",
+      "status": "ACTIVE_NOT_RECRUITING",
       "review_status": "metadata_only"
     },
     {
