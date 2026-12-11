@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T19:40:22.639554+00:00",
+  "updated_at": "2026-12-11T20:50:23.747707+00:00",
   "records": [
     {
       "source": "PubMed",
@@ -9172,7 +9172,7 @@
       "title": "Quality of Life and Life Satisfaction in Pediatric and Adolescent Gymnasts Through Injury",
       "date": "2021-10-22",
       "url": "https://clinicaltrials.gov/study/NCT05110729",
-      "status": "RECRUITING",
+      "status": "UNKNOWN",
       "review_status": "metadata_only"
     },
     {
@@ -9793,7 +9793,7 @@
       "title": "Support Via Online Social Networks to Promote Safe Infant Care Practices",
       "date": "2023-03-02",
       "url": "https://clinicaltrials.gov/study/NCT05767658",
-      "status": "RECRUITING",
+      "status": "ACTIVE_NOT_RECRUITING",
       "review_status": "metadata_only"
     },
     {
@@ -16211,10 +16211,10 @@
     {
       "source": "ClinicalTrials.gov",
       "id": "NCT06791278",
-      "title": "Improvements in Daily Activity and Exercise in School Children: the ActChild Study",
+      "title": "Improvements in Daily Activity and Exercise in School Children: The ActChild Study",
       "date": "2024-12-17",
       "url": "https://clinicaltrials.gov/study/NCT06791278",
-      "status": "NOT_YET_RECRUITING",
+      "status": "RECRUITING",
       "review_status": "metadata_only"
     },
     {
