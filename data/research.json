@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T10:32:10.342751+00:00",
+  "updated_at": "2026-12-19T10:01:14.165520+00:00",
   "records": [
     {
       "source": "PubMed",
@@ -4143,7 +4143,7 @@
       "title": "Jacobson's Progressive Muscle Relaxation Technique on Children With Leukemia Undergoing Chemotherapy.",
       "date": "2024-10-07",
       "url": "https://clinicaltrials.gov/study/NCT06631196",
-      "status": "NOT_YET_RECRUITING",
+      "status": "UNKNOWN",
       "review_status": "metadata_only"
     },
     {
